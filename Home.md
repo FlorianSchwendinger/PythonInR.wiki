@@ -1,4 +1,4 @@
-# Initialization at Start of an R Session on Windows #
+# Automatic Initialization on Windows #
 
 The following explains how to setup an ```.Renviron``` and ```.Rprofile``` file at Windows with a special focus on PythonInR, a general documentation can be found [here](https://stat.ethz.ch/R-manual/R-devel/library/base/html/Startup.html)
 
